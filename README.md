@@ -4,6 +4,7 @@
 
 **Offline Multilingual OCR Workbench & Everyday PDF Toolkit — in Four Focused Workflows, Not 20 Scattered Pages.**
 
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-ShelfPDF-0078D4?style=flat-square&logo=windows&logoColor=fff)](https://apps.microsoft.com/detail/9P26WT27V4T3)
 [![Latest Release](https://img.shields.io/github/v/release/crurui/ShelfPDF?style=flat-square&color=D12229&label=Release)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0E4DA4?style=flat-square)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Engine](https://img.shields.io/badge/Engine-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#why-shelfpdf)
@@ -24,7 +25,8 @@
 <p align="center">
   <em>18th-century German Fraktur scan recognized 100% offline on CPU — side-by-side preview &amp; <code>.txt</code> export.</em><br/>
   <a href="https://media.shelfpdf.com/promo.mp4"><strong>Watch 1-Minute Product Demo (MP4)</strong></a> ·
-  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Download Windows x64 Portable Zip</strong></a> ·
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Get on Microsoft Store</strong></a> ·
+  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable Zip</strong></a> ·
   <a href="https://shelfpdf.com"><strong>Try Online at shelfpdf.com</strong></a>
 </p>
 
@@ -74,8 +76,8 @@ Our fine-tuned **PaddleOCR-based German Fraktur / Blackletter** recognition mode
 ## Download & Usage
 
 ### Windows 10 / 11 (x64)
-1. Download the latest portable archive from **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)**.
-2. Extract to any folder and run `ShelfPDF.exe` (no Python setup or admin rights required).
+1. **Microsoft Store (Recommended)**: Install directly from **[Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)** with automatic updates.
+2. **Portable Zip**: Or download the portable archive from **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)**, extract to any folder, and run `ShelfPDF.exe` (no Python setup or admin rights required).
 3. Need **German Fraktur**, **Korean**, or **Russian**? Select the language inside the OCR Workbench to download the compact offline pack in one click.
 
 ### Web App & Mobile

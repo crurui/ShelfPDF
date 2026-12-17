@@ -4,6 +4,7 @@
 
 **离线多语种 OCR 工作台与常用 PDF 工具箱 —— 四大专注流程，而非 20 个零散页面。**
 
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-ShelfPDF-0078D4?style=flat-square&logo=windows&logoColor=fff)](https://apps.microsoft.com/detail/9P26WT27V4T3)
 [![Latest Release](https://img.shields.io/github/v/release/crurui/ShelfPDF?style=flat-square&color=D12229&label=Release)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Platform](https://img.shields.io/badge/平台-Windows%2010%2F11%20x64-0E4DA4?style=flat-square)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Engine](https://img.shields.io/badge/引擎-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#为什么选择-shelfpdf)
@@ -24,7 +25,8 @@
 <p align="center">
   <em>18 世纪德语哥特体扫描古籍 100% 纯 CPU 离线识别 —— 左页预览对照，右侧实时流式出字并导出 <code>.txt</code>。</em><br/>
   <a href="https://media.shelfpdf.com/promo.mp4"><strong>观看 1 分钟演示视频 (MP4)</strong></a> ·
-  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>下载 Windows x64 便携版</strong></a> ·
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店免费安装</strong></a> ·
+  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 便携版</strong></a> ·
   <a href="https://shelfpdf.com"><strong>访问网页版 shelfpdf.com</strong></a>
 </p>
 
@@ -74,8 +76,8 @@
 ## 下载与使用
 
 ### Windows 10 / 11（64 位）
-1. 前往 **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)** 下载最新便携版压缩包。
-2. 解压到任意文件夹，双击 `ShelfPDF.exe` 即可使用（无需管理员权限，无需配置 Python 环境）。
+1. **微软商店（推荐）**：前往 **[Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)** 一键安装并自动接收更新。
+2. **绿色便携版**：也可在 **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)** 下载便携版压缩包，解压后双击 `ShelfPDF.exe` 即可运行（无需管理员权限，无需配置 Python 环境）。
 3. 如需识别**德语哥特体**、**韩语**或**俄语**，在 OCR 工作台左上角切换语种即可一键下载轻量离线引擎包。
 
 ### 网页版与移动端

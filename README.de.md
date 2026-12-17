@@ -4,6 +4,7 @@
 
 **Offline-OCR für Fraktur & über 50 Sprachen + tägliche PDF-Werkzeuge — in vier klaren Workflows statt 20 verstreuten Seiten.**
 
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-ShelfPDF-0078D4?style=flat-square&logo=windows&logoColor=fff)](https://apps.microsoft.com/detail/9P26WT27V4T3)
 [![Latest Release](https://img.shields.io/github/v/release/crurui/ShelfPDF?style=flat-square&color=D12229&label=Release)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Platform](https://img.shields.io/badge/Plattform-Windows%2010%2F11%20x64-0E4DA4?style=flat-square)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Engine](https://img.shields.io/badge/Engine-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#warum-shelfpdf)
@@ -24,7 +25,8 @@
 <p align="center">
   <em>Historischer Fraktur-Druck aus dem 18. Jahrhundert, 100 % offline auf der CPU erkannt — direkte Vorschau &amp; <code>.txt</code>-Export.</em><br/>
   <a href="https://media.shelfpdf.com/promo.mp4"><strong>1-Minuten-Demo ansehen (MP4)</strong></a> ·
-  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable herunterladen</strong></a> ·
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Im Microsoft Store laden</strong></a> ·
+  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable</strong></a> ·
   <a href="https://shelfpdf.com"><strong>Online unter shelfpdf.com testen</strong></a>
 </p>
 
@@ -74,8 +76,8 @@ Unser auf PaddleOCR basierendes **Fraktur-Erkennungsmodell** (`5,95 MB` FP16 / `
 ## Download & Installation
 
 ### Windows 10 / 11 (x64)
-1. Laden Sie das neueste Portable-Archiv unter **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)** herunter.
-2. Entpacken Sie es und starten Sie `ShelfPDF.exe` (keine Python-Installation oder Admin-Rechte nötig).
+1. **Microsoft Store (empfohlen)**: Direkt über den **[Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)** mit automatischen Updates installieren.
+2. **Portable-Archiv**: Oder das Portable-ZIP unter **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)** herunterladen, entpacken und `ShelfPDF.exe` starten (keine Python-Installation oder Admin-Rechte nötig).
 3. Wählen Sie in der OCR-Workbench **Fraktur** (oder Koreanisch / Russisch), um das kompakte Offline-Modell per Klick zu laden.
 
 ### Web-App & Mobilgeräte
