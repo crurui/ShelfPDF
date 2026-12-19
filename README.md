@@ -2,13 +2,12 @@
 
 # ShelfPDF
 
-**Offline Multilingual OCR Workbench & Everyday PDF Toolkit — in Four Focused Workflows, Not 20 Scattered Pages.**
+**Offline Multilingual & Historical OCR Workbench + Everyday PDF Toolkit — Four Focused Workflows, Not 20 Scattered Pages.**
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-ShelfPDF-0078D4?style=flat-square&logo=windows&logoColor=fff)](https://apps.microsoft.com/detail/9P26WT27V4T3)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Download%20Windows%20App-0078D4?style=flat-square&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9P26WT27V4T3)
 [![Latest Release](https://img.shields.io/github/v/release/crurui/ShelfPDF?style=flat-square&color=D12229&label=Release)](https://github.com/crurui/ShelfPDF/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0E4DA4?style=flat-square)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Engine](https://img.shields.io/badge/Engine-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#why-shelfpdf)
-[![Hugging Face Model](https://img.shields.io/badge/Hugging%20Face-Fraktur%20ONNX%20(5.95%20MB)-F0B400?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/cruziii/ppocr-fraktur-onnx)
+[![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-4%20Historical%20ONNX%20Models-F0B400?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
 [![Live Space](https://img.shields.io/badge/HF%20Space-Try%20Fraktur%20Online-181818?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
 [![Website](https://img.shields.io/badge/Web-shelfpdf.com-D12229?style=flat-square)](https://shelfpdf.com)
 
@@ -23,22 +22,25 @@
 </p>
 
 <p align="center">
-  <em>18th-century German Fraktur scan recognized 100% offline on CPU — side-by-side preview &amp; <code>.txt</code> export.</em><br/>
-  <a href="https://media.shelfpdf.com/promo.mp4"><strong>Watch 1-Minute Product Demo (MP4)</strong></a> ·
-  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Get on Microsoft Store</strong></a> ·
+  <em>18th-century German Fraktur scan recognized 100% offline on CPU — side-by-side preview, 1-click <code>ſ → s</code> conversion, and clean <code>.txt</code> export.</em><br/>
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Install from Microsoft Store</strong></a> ·
   <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable Zip</strong></a> ·
-  <a href="https://shelfpdf.com"><strong>Try Online at shelfpdf.com</strong></a>
+  <a href="https://shelfpdf.com"><strong>Try Free Online at shelfpdf.com</strong></a> ·
+  <a href="https://media.shelfpdf.com/promo.mp4"><strong>1-Min Demo (MP4)</strong></a>
 </p>
 
 ---
 
 ## Why ShelfPDF?
 
-- **Built on PaddleOCR & ONNX Runtime (C++ CPU engine)**: Powered by quantized PP-OCR recognition models that handle noisy scans, complex scripts (Chinese, Japanese, Korean, Cyrillic, Latin), and mixed-language pages without manual engine switching.
-- **Dedicated historical German Fraktur engine (open-weight ~6 MB ONNX)**: In addition to built-in CJK + Latin OCR, download compact offline packs on demand for **German Fraktur / Blackletter**, **Korean**, and **Russian**.
-- **Built for real multi-hundred-page books & scans**: Open a 600-page scanned PDF smoothly, select any page range, watch text stream in side-by-side, cancel anytime, and export clean `.txt`.
-- **Zero signup, no watermarks, offline-ready**: Desktop OCR and local PDF tools run completely on your machine — available on Windows desktop, web (`shelfpdf.com`), and mobile (Android).
-- **Four focused workflows instead of ~20 fragmented pages**: OCR Workbench, Page Processing, Batch PDF, and Images to PDF.
+- **Built on PaddleOCR & ONNX Runtime (C++ CPU engine)**: Handles noisy scans, 50+ modern languages (CJK, Latin, Cyrillic, Korean, Russian), and mixed-language pages smoothly on ordinary CPUs.
+- **4 Dedicated Historical & Academic OCR Engines (~6 MB FP16 each, Apache-2.0 open weights)**:
+  - **[German Fraktur / Blackletter](https://shelfpdf.com/fraktur-ocr/)**: `5.95 MB` FP16 + dedicated `2.35 MB` multi-scale Fraktur line detector (`fraktur_det_r2`), plus 1-click diplomatic `ſ` ↔ modern `s` toggle.
+  - **[Ancient Greek Polytonic](https://shelfpdf.com/ancient-greek-ocr/)**: `5.99 MB` FP16 with full breathing marks, accents (`ἀ, ἁ, ᾄ`), and Greek–Latin academic code-switching.
+  - **[16th–19th c. Antiqua (EN / FR / Latin)](https://shelfpdf.com/antiqua-ocr/)**: `5.96 MB` FP16 resolving long `ſ → s` natively for Early Modern books and newspapers.
+  - **[Hebrew + Niqqud (RTL & BiDi)](https://shelfpdf.com/hebrew-ocr/)**: `5.95 MB` FP16 handling both vocalized Niqqud scripture and modern unvocalized documents/digits, with 1-click `אֶ → א` strip-Niqqud switch.
+- **Built for real multi-hundred-page books**: Open 600+ page scanned PDFs smoothly, pick any page range, watch text stream in side-by-side, cancel anytime, and export UTF-8 `.txt`.
+- **Zero signup, no watermarks, offline-ready**: Free forever on [shelfpdf.com](https://shelfpdf.com) and offline-capable on Windows (Microsoft Store & Portable Zip).
 
 ---
 
@@ -46,9 +48,9 @@
 
 | Workflow | What You Can Do |
 |---|---|
-| **01 · Multilingual OCR Workbench** | Extract text from scanned PDFs and images (50+ languages + Fraktur), side-by-side scan preview, page range selection, live streaming results, `.txt` export. |
-| **02 · Page Processing** | Visually inspect thumbnails, rotate left/right, crop margins across pages, split page ranges, and export PDF pages to images. |
-| **03 · Batch PDF** | Drag-and-drop multiple PDFs to merge, compress (Low / Medium / High), encrypt, or decrypt in one pass. |
+| **01 · Multilingual & Historical OCR** | Extract text from scanned PDFs and images (50+ modern languages + Fraktur, Ancient Greek, Antiqua, Hebrew + Niqqud), side-by-side preview, live streaming, `.txt` export. |
+| **02 · Page Processing** | Visually inspect thumbnails, rotate left/right, crop scan margins across pages, split page ranges, and export PDF pages to images. |
+| **03 · Batch PDF** | Drag-and-drop multiple PDFs to merge, compress (Low / Medium / High), encrypt, or decrypt locally in one pass. |
 | **04 · Images to PDF** | Combine JPG, PNG, and BMP scans into a clean PDF document locally. |
 
 <table>
@@ -64,25 +66,40 @@
 
 ---
 
-## Open-Weight German Fraktur ONNX Model
+## Open-Weight Historical OCR Models & Published Benchmarks
 
-Our fine-tuned **PaddleOCR-based German Fraktur / Blackletter** recognition model (`5.95 MB` FP16 / `11.80 MB` FP32, Apache-2.0) is open-sourced on Hugging Face — preserves diplomatic historical characters (`ſ`, `aͤ`, `oͤ`, `uͤ`, `⸗`, `ꝛ`) natively and runs on pure CPU:
+All 4 specialized ~6 MB FP16 ONNX recognition models (plus `fraktur_det_r2.onnx` and dictionaries) are open-sourced under Apache-2.0 on Hugging Face:
 
-- **Model Weights & Details**: [`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx)
-- **Live Browser Demo (WebAssembly)**: [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+- **All 4 Historical Models (Unified Hub)**: [`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
+- **Standalone Fraktur Repo & Live Browser WASM Demo**: [`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+
+<p align="center">
+  <img src="assets/bnl-fraktur-benchmark.svg" alt="BnL Historical Fraktur OCR Benchmark (ICDAR 2026)" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/bnl-antiqua-benchmark.svg" alt="BnL Historical Antiqua OCR Benchmark (ICDAR 2026)" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/greek-polytonic-benchmark.svg" alt="Ancient Greek Polytonic OCR Benchmark (seal04_test)" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/hebrew-benchmark.svg" alt="Hebrew Full-Page End-to-End OCR Benchmark (HeOCR p-mod-open-v0)" width="920" />
+</p>
 
 ---
 
 ## Download & Usage
 
 ### Windows 10 / 11 (x64)
-1. **Microsoft Store (Recommended)**: Install directly from **[Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)** with automatic updates.
-2. **Portable Zip**: Or download the portable archive from **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)**, extract to any folder, and run `ShelfPDF.exe` (no Python setup or admin rights required).
-3. Need **German Fraktur**, **Korean**, or **Russian**? Select the language inside the OCR Workbench to download the compact offline pack in one click.
+- **Microsoft Store (Recommended, signed & auto-updated)**: [Install ShelfPDF from Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)
+- **Portable Zip**: Download from [GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest), extract, and run `ShelfPDF.exe` (no Python or admin rights needed).
+- Select **Fraktur**, **Ancient Greek**, **Antiqua (16–19c)**, **Hebrew + Niqqud**, **Korean**, or **Russian** inside the OCR Workbench to download its compact signed offline pack (~6–13 MB) on demand.
 
-### Web App & Mobile
-- **Web (No Install)**: **[shelfpdf.com](https://shelfpdf.com)** — online OCR and 100% browser-local PDF page/batch tools.
-- **Android**: See **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)**.
+### Web App
+- **[shelfpdf.com](https://shelfpdf.com)** — free online OCR (all 8 engines) and 100% browser-local PDF page/batch tools.
 
 ---
 
@@ -90,7 +107,7 @@ Our fine-tuned **PaddleOCR-based German Fraktur / Blackletter** recognition mode
 
 - **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** (Apache-2.0) — OCR architecture & pretrained weights
 - **[RapidOCR](https://github.com/RapidAI/RapidOCR)** (Apache-2.0) — ONNX Runtime C++ OCR pipeline inspiration
-- **[GT4HistOCR](https://zenodo.org/records/1344132)** (Springmann et al., 2018, CC-BY 4.0) — historical German Fraktur training corpus
+- **Historical & Multilingual Benchmarks / Corpora**: [GT4HistOCR](https://zenodo.org/records/1344132) (CC-BY 4.0), [BnL Historical Newspapers](https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr) (ICDAR 2026, `arXiv:2604.00725`), [fffoivos/greek-ocr-lines](https://huggingface.co/datasets/fffoivos/greek-ocr-lines), and [HeOCR](https://huggingface.co/HeOCR) (CC0)
 - **[ONNX Runtime](https://github.com/microsoft/onnxruntime)**, **[OpenCV](https://opencv.org/)**, and **[PDFium](https://pdfium.googlesource.com/pdfium/)**
 
 ---

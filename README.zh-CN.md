@@ -2,14 +2,13 @@
 
 # ShelfPDF
 
-**离线多语种 OCR 工作台与常用 PDF 工具箱 —— 四大专注流程，而非 20 个零散页面。**
+**离线多语种与古籍 OCR 工作台 + 常用 PDF 工具箱 —— 四大专注流程，而非 20 个零散页面。**
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-ShelfPDF-0078D4?style=flat-square&logo=windows&logoColor=fff)](https://apps.microsoft.com/detail/9P26WT27V4T3)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-下载%20Windows%20官方版-0078D4?style=flat-square&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9P26WT27V4T3)
 [![Latest Release](https://img.shields.io/github/v/release/crurui/ShelfPDF?style=flat-square&color=D12229&label=Release)](https://github.com/crurui/ShelfPDF/releases/latest)
-[![Platform](https://img.shields.io/badge/平台-Windows%2010%2F11%20x64-0E4DA4?style=flat-square)](https://github.com/crurui/ShelfPDF/releases/latest)
 [![Engine](https://img.shields.io/badge/引擎-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#为什么选择-shelfpdf)
-[![Hugging Face Model](https://img.shields.io/badge/Hugging%20Face-哥特体%20ONNX%20(5.95%20MB)-F0B400?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/cruziii/ppocr-fraktur-onnx)
-[![Live Space](https://img.shields.io/badge/HF%20Space-哥特体在线试测-181818?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+[![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-4%20款开源古籍%20ONNX%20模型-F0B400?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
+[![Live Space](https://img.shields.io/badge/HF%20Space-哥特体浏览器在线试测-181818?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
 [![Website](https://img.shields.io/badge/官网-shelfpdf.com-D12229?style=flat-square)](https://shelfpdf.com)
 
 [English](README.md) · **简体中文** · [Deutsch](README.de.md)
@@ -23,22 +22,25 @@
 </p>
 
 <p align="center">
-  <em>18 世纪德语哥特体扫描古籍 100% 纯 CPU 离线识别 —— 左页预览对照，右侧实时流式出字并导出 <code>.txt</code>。</em><br/>
-  <a href="https://media.shelfpdf.com/promo.mp4"><strong>观看 1 分钟演示视频 (MP4)</strong></a> ·
-  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店免费安装</strong></a> ·
-  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 便携版</strong></a> ·
-  <a href="https://shelfpdf.com"><strong>访问网页版 shelfpdf.com</strong></a>
+  <em>18 世纪德语哥特体扫描古籍 100% 纯 CPU 离线识别 —— 原页对照、一键 <code>ſ → s</code> 现代字形转换并导出 <code>.txt</code>。</em><br/>
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店安装 Windows 版</strong></a> ·
+  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>下载 Windows 便携版</strong></a> ·
+  <a href="https://shelfpdf.com"><strong>网页版免费试用 shelfpdf.com</strong></a> ·
+  <a href="https://media.shelfpdf.com/promo.mp4"><strong>观看 1 分钟演示 (MP4)</strong></a>
 </p>
 
 ---
 
 ## 为什么选择 ShelfPDF？
 
-- **基于 PaddleOCR + ONNX Runtime（C++ 纯 CPU 引擎）**：内置量化多语种识别模型，从容应对噪点扫描件、中日韩/西里尔/拉丁复杂文字及**多语种混排页面，无需反复手动切换引擎**。
-- **专属德语哥特体（Fraktur）开源轻量模型（约 6 MB ONNX）**：开箱自带高性能中英日拉丁识别，软件内一键按需下载轻量离线语言包，扩展支持**德语哥特体**、**韩语**与**俄语**。
-- **专为几百页扫描书与古籍打造**：轻松打开 600+ 页扫描 PDF，自由指定页码范围，边识别边预览、随时取消，一键导出干净的 `.txt` 文本。
-- **零注册、无水印、本地离线**：桌面端 OCR 与本地 PDF 工具全程在你的设备上运行，覆盖 Windows 桌面端、网页版（`shelfpdf.com`）与移动端（Android）。
-- **四大专注工作流**：告别二十个零散微工具页面，把高频 OCR 与 PDF 处理收敛在四个直觉流程中。
+- **基于 PaddleOCR + ONNX Runtime（C++ 纯 CPU 引擎）**：开箱覆盖中英日韩俄等 50+ 现代语言，支持多语种混排与噪点扫描件，普通电脑无显卡亦可高速运行。
+- **4 款专属历史古籍与学术 OCR 引擎（每款仅 ~6 MB FP16，Apache-2.0 开源权重）**：
+  - **[德语哥特体（Fraktur）](https://shelfpdf.com/fraktur-ocr/)**：`5.95 MB` FP16 + 专属 `2.35 MB` 多尺度哥特体切行检测器（`fraktur_det_r2`），内置一键外交体 `ſ` ↔ 现代 `s` 切换开关；
+  - **[古希腊语多调体（Polytonic Greek）](https://shelfpdf.com/ancient-greek-ocr/)**：`5.99 MB` FP16，完整保留呼吸符、重音符（`ἀ, ἁ, ᾄ`）并支持英/拉/古希腊语混排；
+  - **[16–19 世纪旧罗马体（Antiqua）](https://shelfpdf.com/antiqua-ocr/)**：`5.96 MB` FP16，英/法/近代早期拉丁三语合一，原生消除长 `ſ` 误认 `f` 问题；
+  - **[希伯来语 + 元音点（Hebrew + Niqqud）](https://shelfpdf.com/hebrew-ocr/)**：`5.95 MB` FP16，原生 RTL/BiDi 混排，兼顾带元音点经籍与现代扫描公文，内置一键 `אֶ → א` 去元音点开关。
+- **专为几百页扫描大书打造**：流畅打开 600+ 页扫描 PDF，自由选择页码范围，边识别边流式预览、随时取消并导出 UTF-8 `.txt`。
+- **零注册、无水印、离线优先**：网页版（[shelfpdf.com](https://shelfpdf.com)）永久免费，Windows 桌面版支持完全离线运行。
 
 ---
 
@@ -46,9 +48,9 @@
 
 | 工作流 | 核心功能 |
 |---|---|
-| **01 · 多语种 OCR 工作台** | 扫描 PDF 与图片文字提取（50+ 语种 + 德语哥特体），原页与文本左右对照、自定义页码范围、随时中断、导出 `.txt`。 |
+| **01 · 多语种与古籍 OCR 工作台** | 扫描 PDF 与图片文字提取（50+ 语种 + 4 大古籍引擎），左右原页对照、页码范围、随时取消、导出 `.txt`。 |
 | **02 · 页面处理** | 缩略图快速浏览、左/右旋转、可视化裁切页边、按页拆分、PDF 批量转图片。 |
-| **03 · 批量 PDF** | 拖拽多个 PDF 文件，一次性完成合并、压缩（低 / 中 / 高）、加密或解密。 |
+| **03 · 批量 PDF** | 拖拽多个 PDF 文件，纯本地一次性完成合并、压缩（低 / 中 / 高）、加密或解密。 |
 | **04 · 图片转 PDF** | 本地批量将 JPG / PNG / BMP 扫描图合成整洁的 PDF 文件。 |
 
 <table>
@@ -64,25 +66,40 @@
 
 ---
 
-## 开源德语哥特体（Fraktur）ONNX 模型
+## 开源古籍 OCR 模型与公开基准评测
 
-基于 PaddleOCR 架构专项微调的 **德语哥特体 ONNX 识别模型**（FP16 `5.95 MB` / FP32 `11.80 MB`，Apache-2.0）已开源至 Hugging Face，原生保真外交体历史字形（长 `ſ`、`aͤ`/`oͤ`/`uͤ`、`⸗`、`ꝛ`），纯 CPU 即可高速运行：
+全部 4 款约 6 MB FP16 轻量 ONNX 模型（含专属 `fraktur_det_r2.onnx` 与词表）已按 Apache-2.0 协议统一开源至 Hugging Face：
 
-- **开源模型权重与说明**：[`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx)
-- **浏览器在线试测（WebAssembly）**：[`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+- **4 款古籍模型统一仓库**：[`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
+- **哥特体独立仓 & 浏览器 WASM 在线试测**：[`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+
+<p align="center">
+  <img src="assets/bnl-fraktur-benchmark.svg" alt="BnL 历史德语哥特体旧报评测对比（ICDAR 2026）" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/bnl-antiqua-benchmark.svg" alt="BnL 16–19 世纪旧罗马体评测对比（ICDAR 2026）" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/greek-polytonic-benchmark.svg" alt="古希腊语多调体 seal04_test 评测对比" width="920" />
+</p>
+
+<p align="center">
+  <img src="assets/hebrew-benchmark.svg" alt="希伯来语 HeOCR p-mod-open-v0 全页端到端盲测对比" width="920" />
+</p>
 
 ---
 
 ## 下载与使用
 
 ### Windows 10 / 11（64 位）
-1. **微软商店（推荐）**：前往 **[Microsoft Store](https://apps.microsoft.com/detail/9P26WT27V4T3)** 一键安装并自动接收更新。
-2. **绿色便携版**：也可在 **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)** 下载便携版压缩包，解压后双击 `ShelfPDF.exe` 即可运行（无需管理员权限，无需配置 Python 环境）。
-3. 如需识别**德语哥特体**、**韩语**或**俄语**，在 OCR 工作台左上角切换语种即可一键下载轻量离线引擎包。
+- **Microsoft Store（推荐，微软官方签名、国内直连高速下载）**：[前往微软商店安装 ShelfPDF](https://apps.microsoft.com/detail/9P26WT27V4T3)
+- **绿色便携版**：前往 [GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest) 下载压缩包，解压即用，无需管理员权限或 Python 环境。
+- 在 OCR 工作台下拉菜单选择**德语哥特体 / 古希腊语 / 旧罗马体 / 希伯来语 / 韩语 / 俄语**，即可按需一键下载约 6–13 MB 离线模型包。
 
-### 网页版与移动端
-- **网页版（免安装）**：**[shelfpdf.com](https://shelfpdf.com)** —— 在线 OCR 与 100% 浏览器本地运行的 PDF 工具。
-- **Android 移动端**：请关注 **[GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest)**。
+### 网页版
+- **[shelfpdf.com](https://shelfpdf.com)** —— 全 8 款引擎在线 OCR，以及 100% 浏览器本地运行的 PDF 工具。
 
 ---
 
@@ -90,7 +107,7 @@
 
 - **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)**（Apache-2.0）—— 底层识别架构与预训练权重
 - **[RapidOCR](https://github.com/RapidAI/RapidOCR)**（Apache-2.0）—— ONNX Runtime C++ 推理管线启发
-- **[GT4HistOCR](https://zenodo.org/records/1344132)**（Springmann 等，2018，CC-BY 4.0）—— 德语哥特体历史训练语料
+- **公开评测与历史语料**：[GT4HistOCR](https://zenodo.org/records/1344132)（CC-BY 4.0）、[BnL Historical Newspapers](https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr)（ICDAR 2026，`arXiv:2604.00725`）、[fffoivos/greek-ocr-lines](https://huggingface.co/datasets/fffoivos/greek-ocr-lines)、[HeOCR](https://huggingface.co/HeOCR)（CC0）
 - **[ONNX Runtime](https://github.com/microsoft/onnxruntime)**、**[OpenCV](https://opencv.org/)** 与 **[PDFium](https://pdfium.googlesource.com/pdfium/)**
 
 ---

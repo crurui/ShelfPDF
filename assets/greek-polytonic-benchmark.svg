@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" role="img" aria-label="Ancient Greek Polytonic Line-Level Rec ONNX Benchmark on sealed hand-checked fffoivos/greek-ocr-lines seal04_test comparing ShelfPDF 5.99 MB FP16 v2 ONNX against fffoivos/greek-ocr official scores">
+  <defs>
+    <style>
+      .canvas { fill: #FAF9F6; stroke: #E2DFD7; stroke-width: 1.5; }
+      .panel { fill: #FFFFFF; stroke: #E5E2DA; stroke-width: 1.2; }
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #151515; }
+      .subtitle { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; fill: #525252; }
+      .sec-title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.2px; font-weight: 800; fill: #262626; letter-spacing: 0.2px; }
+      .model { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1A1A; }
+      .model-ours { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.9px; font-weight: 800; fill: #B71C1C; }
+      .meta { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; fill: #666666; }
+      .val { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #333333; }
+      .val-ours { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.5px; font-weight: 800; fill: #B71C1C; }
+      .val-indomain { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #1E4E8C; }
+      .axis { font-family: 'Consolas', monospace; font-size: 10.5px; fill: #7A7A7A; }
+      .grid { stroke: #ECE9E2; stroke-width: 1; stroke-dasharray: 3,3; }
+      .bar-ours { fill: #D12229; }
+      .bar-indomain { fill: #2B6CB0; }
+      .bar-zs { fill: #94A3B8; }
+      .tag-text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.4px; font-weight: 600; fill: #444444; }
+      .footer { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.0px; fill: #5C5C5C; }
+
+    </style>
+  </defs>
+
+  <rect class="canvas" x="1" y="1" width="918" height="538" rx="10" />
+
+  <text class="title" x="28" y="37">Ancient Greek Polytonic (Line-Level Rec ONNX) — Sealed Test seal04_test</text>
+  <text class="subtitle" x="28" y="56">NFC Character Error Rate (CER %, lower is better) · Official hand-checked script splits · Baselines: fffoivos/greek-ocr evaluation/REPORT.md (Oct 2026)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="70" width="12" height="12" rx="2" class="bar-ours" />
+  <text class="tag-text" x="46" y="80">ShelfPDF Ancient Greek ONNX v2 (5.99 MB FP16 · 318-char Greek+Latin · CPU)</text>
+  <rect x="498" y="70" width="12" height="12" rx="2" class="bar-indomain" />
+  <text class="tag-text" x="516" y="80">fffoivos/greek-ocr v0.10 (15.1–59.4 MB · 1M train lines · Official SOTA)</text>
+
+  <!-- PANEL A: Polytonic Greek Subset (721 hand-checked lines) -->
+  <!-- X axis: x=300 (0.0%) to x=780 (2.0%) => 240px per 1% CER -->
+  <rect class="panel" x="24" y="92" width="872" height="192" rx="6" />
+  <text class="sec-title" x="38" y="113">A. Polytonic Greek Subset (greek_poly · All 721 Hand-Checked Lines in seal04_test)</text>
+
+  <line class="grid" x1="300" y1="122" x2="300" y2="262" />
+  <line class="grid" x1="420" y1="122" x2="420" y2="262" />
+  <line class="grid" x1="540" y1="122" x2="540" y2="262" />
+  <line class="grid" x1="660" y1="122" x2="660" y2="262" />
+  <line class="grid" x1="780" y1="122" x2="780" y2="262" />
+  <text class="axis" x="296" y="276">0.0%</text>
+  <text class="axis" x="411" y="276">0.5%</text>
+  <text class="axis" x="531" y="276">1.0%</text>
+  <text class="axis" x="651" y="276">1.5%</text>
+  <text class="axis" x="771" y="276">2.0%</text>
+
+  <!-- A1: fffoivos x2 0.90% -> 216px -->
+  <text class="model" x="40" y="143">fffoivos/greek-ocr x2</text>
+  <text class="meta" x="40" y="156">59.4 MB · 14.8M params (9.9× larger)</text>
+  <rect class="bar-indomain" x="300" y="132" width="216" height="20" rx="3" />
+  <text class="val-indomain" x="524" y="147">0.90%</text>
+
+  <!-- A2: fffoivos x1 1.00% -> 240px -->
+  <text class="model" x="40" y="177">fffoivos/greek-ocr x1</text>
+  <text class="meta" x="40" y="190">15.1 MB · 3.8M params (2.5× larger)</text>
+  <rect class="bar-indomain" x="300" y="166" width="240" height="20" rx="3" />
+  <text class="val-indomain" x="548" y="181">1.00%</text>
+
+  <!-- A3: fffoivos x1.5 1.03% -> 247.2px -->
+  <text class="model" x="40" y="211">fffoivos/greek-ocr x1.5</text>
+  <text class="meta" x="40" y="224">33.6 MB · 8.4M params (5.6× larger)</text>
+  <rect class="bar-indomain" x="300" y="200" width="247.2" height="20" rx="3" />
+  <text class="val-indomain" x="555" y="215">1.03%</text>
+
+  <!-- A4: ShelfPDF Greek ONNX v2 1.11% -> 266.4px -->
+  <rect x="30" y="228" width="858" height="33" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="244">ShelfPDF Greek ONNX v2 (Ours)</text>
+  <text class="meta" x="40" y="256">5.99 MB FP16 · Dynamic-width CPU</text>
+  <rect class="bar-ours" x="300" y="235" width="266.4" height="20" rx="3" />
+  <text class="val-ours" x="574" y="250">1.11%</text>
+  <text class="meta" x="628" y="250">(pad1280: 1.09% · seal04_dev: 0.67%)</text>
+
+  <!-- PANEL B: Greek-Latin Bilingual Code-Switching (218 hand-checked lines) -->
+  <!-- X axis: x=300 (0.0%) to x=780 (2.0%) => 240px per 1% CER -->
+  <rect class="panel" x="24" y="294" width="872" height="192" rx="6" />
+  <text class="sec-title" x="38" y="315">B. Greek–Latin Bilingual Code-Switching (greek_latin_cs · All 218 Hand-Checked Lines in seal04_test)</text>
+
+  <line class="grid" x1="300" y1="324" x2="300" y2="464" />
+  <line class="grid" x1="420" y1="324" x2="420" y2="464" />
+  <line class="grid" x1="540" y1="324" x2="540" y2="464" />
+  <line class="grid" x1="660" y1="324" x2="660" y2="464" />
+  <line class="grid" x1="780" y1="324" x2="780" y2="464" />
+  <text class="axis" x="296" y="478">0.0%</text>
+  <text class="axis" x="411" y="478">0.5%</text>
+  <text class="axis" x="531" y="478">1.0%</text>
+  <text class="axis" x="651" y="478">1.5%</text>
+  <text class="axis" x="771" y="478">2.0%</text>
+
+  <!-- B1: fffoivos x2 0.93% -> 223.2px -->
+  <text class="model" x="40" y="345">fffoivos/greek-ocr x2</text>
+  <text class="meta" x="40" y="358">59.4 MB · Exact-line 78.0%</text>
+  <rect class="bar-indomain" x="300" y="334" width="223.2" height="20" rx="3" />
+  <text class="val-indomain" x="531" y="349">0.93%</text>
+
+  <!-- B2: fffoivos x1.5 1.08% -> 259.2px -->
+  <text class="model" x="40" y="379">fffoivos/greek-ocr x1.5</text>
+  <text class="meta" x="40" y="392">33.6 MB · Exact-line 75.7%</text>
+  <rect class="bar-indomain" x="300" y="368" width="259.2" height="20" rx="3" />
+  <text class="val-indomain" x="567" y="383">1.08%</text>
+
+  <!-- B3: fffoivos x1 1.12% -> 268.8px -->
+  <text class="model" x="40" y="413">fffoivos/greek-ocr x1</text>
+  <text class="meta" x="40" y="426">15.1 MB · Exact-line 73.9%</text>
+  <rect class="bar-indomain" x="300" y="402" width="268.8" height="20" rx="3" />
+  <text class="val-indomain" x="577" y="417">1.12%</text>
+
+  <!-- B4: ShelfPDF Greek ONNX v2 1.20% -> 288px -->
+  <rect x="30" y="430" width="858" height="33" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="446">ShelfPDF Greek ONNX v2 (Ours)</text>
+  <text class="meta" x="40" y="458">5.99 MB FP16 · Exact-line 74.8%</text>
+  <rect class="bar-ours" x="300" y="437" width="288" height="20" rx="3" />
+  <text class="val-ours" x="596" y="452">1.20%</text>
+  <text class="meta" x="650" y="452">(pure Latin 239 lines: 1.23% vs 1.16%)</text>
+
+  <!-- Footnotes -->
+  <text class="footer" x="24" y="508">Granularity: Single-line recognition (Rec ONNX) on held-out seal04_test (never seen in training). Baselines quoted verbatim from fffoivos/greek-ocr/evaluation/REPORT.md.</text>
+  <text class="footer" x="24" y="525">Scope note: ShelfPDF Greek v2 focuses strictly on Greek + scholarly Latin (318-char vocab; Cyrillic handled by ShelfPDF's separate Russian pack). Monotonic Greek (421 lines): 3.45%.</text>
+</svg>

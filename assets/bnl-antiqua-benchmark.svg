@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 532" width="920" height="532" role="img" aria-label="16th-19th c. Antiqua Line-Level Rec ONNX Benchmark on BnL Historical Newspapers (4,821 test lines) comparing ShelfPDF Antiqua ONNX against ICDAR 2026 Table 4 baselines">
+  <defs>
+    <style>
+      .canvas { fill: #FAF9F6; stroke: #E2DFD7; stroke-width: 1.5; }
+      .panel { fill: #FFFFFF; stroke: #E5E2DA; stroke-width: 1.2; }
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #151515; }
+      .subtitle { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; fill: #525252; }
+      .sec-title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.2px; font-weight: 800; fill: #262626; letter-spacing: 0.2px; }
+      .model { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1A1A; }
+      .model-ours { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.9px; font-weight: 800; fill: #B71C1C; }
+      .meta { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; fill: #666666; }
+      .val { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #333333; }
+      .val-ours { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.5px; font-weight: 800; fill: #B71C1C; }
+      .val-indomain { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #1E4E8C; }
+      .axis { font-family: 'Consolas', monospace; font-size: 10.5px; fill: #7A7A7A; }
+      .grid { stroke: #ECE9E2; stroke-width: 1; stroke-dasharray: 3,3; }
+      .bar-ours { fill: #D12229; }
+      .bar-indomain { fill: #2B6CB0; }
+      .bar-zs { fill: #94A3B8; }
+      .tag-text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.4px; font-weight: 600; fill: #444444; }
+      .footer { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.0px; fill: #5C5C5C; }
+
+    </style>
+  </defs>
+
+  <rect class="canvas" x="1" y="1" width="918" height="530" rx="10" />
+
+  <text class="title" x="28" y="37">16th–19th c. Antiqua (Line-Level Rec ONNX) — BnL Newspapers (4,821 Lines)</text>
+  <text class="subtitle" x="28" y="56">Character Error Rate (CER %, lower is better) · Full official test split (198,782 chars) · Baselines: ICDAR 2026 (arXiv:2604.00725, Apr 2026, Table 4)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="70" width="12" height="12" rx="2" class="bar-ours" />
+  <text class="tag-text" x="46" y="80">ShelfPDF Antiqua ONNX (In-domain · 5.96 MB FP16 · CPU)</text>
+  <rect x="404" y="70" width="12" height="12" rx="2" class="bar-indomain" />
+  <text class="tag-text" x="422" y="80">Fine-tuned on BnL (GPU · ICDAR 2026)</text>
+  <rect x="668" y="70" width="12" height="12" rx="2" class="bar-zs" />
+  <text class="tag-text" x="686" y="80">Zero-shot External OCR</text>
+
+  <!-- Chart Panel -->
+  <rect class="panel" x="24" y="92" width="872" height="378" rx="6" />
+
+  <!-- X axis: x=300 (0%) to x=780 (16%) => 30px per 1% CER -->
+  <line class="grid" x1="300" y1="106" x2="300" y2="448" />
+  <line class="grid" x1="420" y1="106" x2="420" y2="448" />
+  <line class="grid" x1="540" y1="106" x2="540" y2="448" />
+  <line class="grid" x1="660" y1="106" x2="660" y2="448" />
+  <line class="grid" x1="780" y1="106" x2="780" y2="448" />
+  <text class="axis" x="296" y="463">0%</text>
+  <text class="axis" x="415" y="463">4%</text>
+  <text class="axis" x="535" y="463">8%</text>
+  <text class="axis" x="652" y="463">12%</text>
+  <text class="axis" x="772" y="463">16%</text>
+
+  <!-- Row 1: ShelfPDF Antiqua ONNX (Ours) 1.68% -> 50.4px -->
+  <rect x="30" y="109" width="858" height="36" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="125">ShelfPDF Antiqua ONNX (Ours)</text>
+  <text class="meta" x="40" y="138">EarlyModernLatin + BnL · 5.96 MB FP16 · CPU</text>
+  <rect class="bar-ours" x="300" y="117" width="50.4" height="20" rx="3" />
+  <text class="val-ours" x="358" y="132">1.68%</text>
+  <text class="meta" x="412" y="132">(raw unnormalized · WER 3.63% · 87.6% exact)</text>
+
+  <!-- Row 2: Mamba-AR 1.83% -> 54.9px -->
+  <text class="model" x="40" y="164">Mamba-AR</text>
+  <text class="meta" x="40" y="177">Fine-tuned on BnL · 2,898 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="153" width="54.9" height="20" rx="3" />
+  <text class="val-indomain" x="363" y="168">1.83%</text>
+
+  <!-- Row 3: DAN 1.83% -> 54.9px -->
+  <text class="model" x="40" y="201">DAN</text>
+  <text class="meta" x="40" y="214">Fine-tuned on BnL · 706 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="190" width="54.9" height="20" rx="3" />
+  <text class="val-indomain" x="363" y="205">1.83%</text>
+
+  <!-- Row 4: VAN 1.85% -> 55.5px -->
+  <text class="model" x="40" y="238">VAN</text>
+  <text class="meta" x="40" y="251">Fine-tuned on BnL · 1,379 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="227" width="55.5" height="20" rx="3" />
+  <text class="val-indomain" x="364" y="242">1.85%</text>
+
+  <!-- Row 5: Mamba-CTC 2.18% -> 65.4px -->
+  <text class="model" x="40" y="275">Mamba-CTC</text>
+  <text class="meta" x="40" y="288">Fine-tuned on BnL · 543 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="264" width="65.4" height="20" rx="3" />
+  <text class="val-indomain" x="373" y="279">2.18%</text>
+
+  <!-- Row 6: TrOCR fine-tuned 3.62% -> 108.6px -->
+  <text class="model" x="40" y="312">TrOCR (fine-tuned)</text>
+  <text class="meta" x="40" y="325">Fine-tuned on BnL · 334M params · 1,472 MB GPU</text>
+  <rect class="bar-indomain" x="300" y="301" width="108.6" height="20" rx="3" />
+  <text class="val-indomain" x="417" y="316">3.62%</text>
+
+  <!-- Row 7: Tesseract v5 4.79% -> 143.7px -->
+  <text class="model" x="40" y="349">Tesseract v5</text>
+  <text class="meta" x="40" y="362">Zero-shot · Open-source LSTM</text>
+  <rect class="bar-zs" x="300" y="338" width="143.7" height="20" rx="3" />
+  <text class="val" x="452" y="353">4.79%</text>
+
+  <!-- Row 8: PERO-OCR 13.50% -> 405px -->
+  <text class="model" x="40" y="386">PERO-OCR (eu_cz_2022)</text>
+  <text class="meta" x="40" y="399">Zero-shot · Pretrained EU newspaper model</text>
+  <rect class="bar-zs" x="300" y="375" width="405" height="20" rx="3" />
+  <text class="val" x="713" y="390">13.50%</text>
+
+  <!-- Row 9: TrOCR zero-shot 15.46% -> 463.8px -->
+  <text class="model" x="40" y="423">TrOCR (zero-shot)</text>
+  <text class="meta" x="40" y="436">Zero-shot · 334M params · Off-the-shelf</text>
+  <rect class="bar-zs" x="300" y="412" width="463.8" height="20" rx="3" />
+  <text class="val" x="772" y="427">15.46%</text>
+
+  <!-- Footnotes -->
+  <text class="footer" x="24" y="494">Granularity: Single-line recognition (Rec ONNX), matching ICDAR 2026 Table 4 protocol. Trained on EarlyModernLatin + BnL train; evaluated raw on ALL 4,821 test lines.</text>
+  <text class="footer" x="24" y="512">Paper: Agbeti-Messan et al., "A Benchmark of State-Space Models vs. Transformers and BiLSTM-based Models for Historical Newspaper OCR", ICDAR 2026 (arXiv:2604.00725, Table 4).</text>
+</svg>

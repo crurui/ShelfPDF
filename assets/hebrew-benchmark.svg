@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 676" width="920" height="676" role="img" aria-label="Hebrew Full-Page End-to-End Zero-Shot OCR Benchmark on HeOCR/p-mod-open-v0 (65 carriers, 93,728 chars) where ShelfPDF v2 ranks #1 overall at 18.57% CER">
+  <defs>
+    <style>
+      .canvas { fill: #FAF9F6; stroke: #E2DFD7; stroke-width: 1.5; }
+      .panel { fill: #FFFFFF; stroke: #E5E2DA; stroke-width: 1.2; }
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #151515; }
+      .subtitle { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; fill: #525252; }
+      .sec-title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.2px; font-weight: 800; fill: #262626; letter-spacing: 0.2px; }
+      .model { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1A1A; }
+      .model-ours { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.9px; font-weight: 800; fill: #B71C1C; }
+      .meta { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; fill: #666666; }
+      .val { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #333333; }
+      .val-ours { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.5px; font-weight: 800; fill: #B71C1C; }
+      .val-indomain { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #1E4E8C; }
+      .axis { font-family: 'Consolas', monospace; font-size: 10.5px; fill: #7A7A7A; }
+      .grid { stroke: #ECE9E2; stroke-width: 1; stroke-dasharray: 3,3; }
+      .bar-ours { fill: #D12229; }
+      .bar-indomain { fill: #2B6CB0; }
+      .bar-zs { fill: #94A3B8; }
+      .tag-text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.4px; font-weight: 600; fill: #444444; }
+      .footer { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.0px; fill: #5C5C5C; }
+
+    </style>
+  </defs>
+
+  <rect class="canvas" x="1" y="1" width="918" height="674" rx="10" />
+
+  <text class="title" x="28" y="37">Hebrew &amp; Niqqud (Full-Page End-to-End · Zero-Shot OOD) — HeOCR/p-mod-open-v0</text>
+  <text class="subtitle" x="28" y="56">Page-level CER (%, lower is better) · 65 full-page carriers (31 pages, 93,728 chars) · Official baselines: HeOCR/p-mod-open-v0 scores.json</text>
+
+  <!-- Legend -->
+  <rect x="28" y="70" width="12" height="12" rx="2" class="bar-ours" />
+  <text class="tag-text" x="46" y="80">ShelfPDF Full-Page Pipeline v2 (5.95 MB FP16 + generic Det · CPU · Zero-shot)</text>
+  <rect x="524" y="70" width="12" height="12" rx="2" class="bar-indomain" />
+  <text class="tag-text" x="542" y="80">Specialized Hebrew Engines</text>
+  <rect x="720" y="70" width="12" height="12" rx="2" class="bar-zs" />
+  <text class="tag-text" x="738" y="80">Generic Tesseract / CRNN</text>
+
+  <!-- PANEL A: Full 65-Carrier Pooled Set (93,728 Chars) -->
+  <!-- X axis: x=310 (0%) to x=810 (30%) => 16.6667px per 1% -->
+  <rect class="panel" x="24" y="92" width="872" height="288" rx="6" />
+  <text class="sec-title" x="38" y="113">A. Full Benchmark Pooled — All 65 Full-Page Carriers (31 Pages, 93,728 Chars · #1 Overall)</text>
+
+  <line class="grid" x1="310" y1="122" x2="310" y2="358" />
+  <line class="grid" x1="476.7" y1="122" x2="476.7" y2="358" />
+  <line class="grid" x1="643.3" y1="122" x2="643.3" y2="358" />
+  <line class="grid" x1="810" y1="122" x2="810" y2="358" />
+  <text class="axis" x="306" y="372">0%</text>
+  <text class="axis" x="469" y="372">10%</text>
+  <text class="axis" x="635" y="372">20%</text>
+  <text class="axis" x="802" y="372">30%</text>
+
+  <!-- A1: ShelfPDF Full-Page v2 18.57% -> 309.5px -->
+  <rect x="30" y="125" width="858" height="33" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="141">ShelfPDF Full-Page v2 (Ours)</text>
+  <text class="meta" x="40" y="153">Zero-shot · 5.95 MB FP16 + generic Det · CPU</text>
+  <rect class="bar-ours" x="310" y="132" width="309.5" height="20" rx="3" />
+  <text class="val-ours" x="627" y="147">18.57%</text>
+  <text class="meta" x="685" y="147">(#1 overall · Heb Bag CER 1.27%)</text>
+
+  <!-- A2: Rivok Full 19.71% -> 328.5px -->
+  <text class="model" x="40" y="175">Rivok Full (Tesseract 5 LSTM)</text>
+  <text class="meta" x="40" y="188">Specialized modern Hebrew Tesseract</text>
+  <rect class="bar-indomain" x="310" y="164" width="328.5" height="20" rx="3" />
+  <text class="val-indomain" x="646" y="179">19.71%</text>
+
+  <!-- A3: Rivok Lite 20.37% -> 339.5px -->
+  <text class="model" x="40" y="208">Rivok Lite (Tesseract 5 LSTM)</text>
+  <text class="meta" x="40" y="221">Lightweight specialized Hebrew Tesseract</text>
+  <rect class="bar-indomain" x="310" y="197" width="339.5" height="20" rx="3" />
+  <text class="val-indomain" x="657" y="212">20.37%</text>
+
+  <!-- A4: heocr-modern-1 20.42% -> 340.3px -->
+  <text class="model" x="40" y="241">heocr-modern-1</text>
+  <text class="meta" x="40" y="254">Specialized modern Hebrew CRNN</text>
+  <rect class="bar-indomain" x="310" y="230" width="340.3" height="20" rx="3" />
+  <text class="val-indomain" x="658" y="245">20.42%</text>
+
+  <!-- A5: Rivok Paddle 20.87% -> 347.8px -->
+  <text class="model" x="40" y="274">Rivok Paddle (PaddleOCR v3.7 · CUDA)</text>
+  <text class="meta" x="40" y="287">Fine-tuned Hebrew DBNet + server Rec · GPU</text>
+  <rect class="bar-indomain" x="310" y="263" width="347.8" height="20" rx="3" />
+  <text class="val-indomain" x="666" y="278">20.87%</text>
+
+  <!-- A6: Tesseract v5 tessdata-best 21.16% -> 352.7px -->
+  <text class="model" x="40" y="307">Tesseract v5 (tessdata-best)</text>
+  <text class="meta" x="40" y="320">Official Tesseract Hebrew LSTM</text>
+  <rect class="bar-zs" x="310" y="296" width="352.7" height="20" rx="3" />
+  <text class="val" x="671" y="311">21.16%</text>
+
+  <!-- A7: heocr-crnn-640k 23.21% -> 386.8px -->
+  <text class="model" x="40" y="340">heocr-crnn-640k</text>
+  <text class="meta" x="40" y="353">Open-source HeOCR baseline CRNN</text>
+  <rect class="bar-zs" x="310" y="329" width="386.8" height="20" rx="3" />
+  <text class="val" x="705" y="344">23.21%</text>
+
+  <!-- PANEL B: Office Scanner Stratum (17 Unseen Full Pages) -->
+  <!-- X axis: x=310 (0%) to x=810 (25%) => 20px per 1% -->
+  <rect class="panel" x="24" y="390" width="872" height="226" rx="6" />
+  <text class="sec-title" x="38" y="411">B. Office Scanner Stratum — 17 Unseen Scanned Pages (Phone-B 17p: 14.87% · Phone-A 17p: 15.26%)</text>
+
+  <line class="grid" x1="310" y1="420" x2="310" y2="594" />
+  <line class="grid" x1="410" y1="420" x2="410" y2="594" />
+  <line class="grid" x1="510" y1="420" x2="510" y2="594" />
+  <line class="grid" x1="610" y1="420" x2="610" y2="594" />
+  <line class="grid" x1="710" y1="420" x2="710" y2="594" />
+  <line class="grid" x1="810" y1="420" x2="810" y2="594" />
+  <text class="axis" x="306" y="608">0%</text>
+  <text class="axis" x="405" y="608">5%</text>
+  <text class="axis" x="502" y="608">10%</text>
+  <text class="axis" x="602" y="608">15%</text>
+  <text class="axis" x="702" y="608">20%</text>
+  <text class="axis" x="802" y="608">25%</text>
+
+  <!-- B1: ShelfPDF Full-Page v2 15.41% -> 308.2px -->
+  <rect x="30" y="423" width="858" height="33" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="439">ShelfPDF Full-Page v2 (Ours)</text>
+  <text class="meta" x="40" y="451">Zero-shot · 5.95 MB FP16 + generic Det · CPU</text>
+  <rect class="bar-ours" x="310" y="430" width="308.2" height="20" rx="3" />
+  <text class="val-ours" x="626" y="445">15.41%</text>
+  <text class="meta" x="684" y="445">(#1 · Heb Bag CER 1.31%)</text>
+
+  <!-- B2: Rivok Paddle 17.39% -> 347.8px -->
+  <text class="model" x="40" y="473">Rivok Paddle (PaddleOCR v3.7 · CUDA)</text>
+  <text class="meta" x="40" y="486">Fine-tuned Hebrew PaddleOCR · GPU</text>
+  <rect class="bar-indomain" x="310" y="462" width="347.8" height="20" rx="3" />
+  <text class="val-indomain" x="666" y="477">17.39%</text>
+
+  <!-- B3: Rivok Full 17.90% -> 358px -->
+  <text class="model" x="40" y="507">Rivok Full (Tesseract 5 LSTM)</text>
+  <text class="meta" x="40" y="520">Specialized modern Hebrew Tesseract</text>
+  <rect class="bar-indomain" x="310" y="496" width="358" height="20" rx="3" />
+  <text class="val-indomain" x="676" y="511">17.90%</text>
+
+  <!-- B4: Tesseract v5 tessdata-best 19.57% -> 391.4px -->
+  <text class="model" x="40" y="541">Tesseract v5 (tessdata-best)</text>
+  <text class="meta" x="40" y="554">Official Tesseract Hebrew LSTM</text>
+  <rect class="bar-zs" x="310" y="530" width="391.4" height="20" rx="3" />
+  <text class="val" x="709" y="545">19.57%</text>
+
+  <!-- B5: heocr-modern-1 21.09% -> 421.8px -->
+  <text class="model" x="40" y="575">heocr-modern-1</text>
+  <text class="meta" x="40" y="588">Specialized modern Hebrew CRNN</text>
+  <rect class="bar-indomain" x="310" y="564" width="421.8" height="20" rx="3" />
+  <text class="val-indomain" x="740" y="579">21.09%</text>
+
+  <!-- Footnotes -->
+  <text class="footer" x="24" y="640">Granularity: Full-page end-to-end (Det + Crop + Rec + RTL sort via pdf_ocr.dll), zero-shot on unseen pages. Archive (5p): 39.85% (#1 vs 42.13%–46.92%); Issuer-render (9p tables): 28.44%.</text>
+  <text class="footer" x="24" y="657">Line-level held-out reference (separate): 1.04% CER on 821 historical print lines; 0.08% CER on 1,773 vocalized Niqqud lines; 0.023% spurious Niqqud on unvocalized modern pages (22/93,728 chars).</text>
+</svg>

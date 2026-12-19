@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 498" width="920" height="498" role="img" aria-label="German Fraktur Line-Level Rec ONNX Zero-Shot Benchmark on BnL Historical Newspapers (3,507 test lines) comparing ShelfPDF Fraktur ONNX against ICDAR 2026 Table 5 baselines">
+  <defs>
+    <style>
+      .canvas { fill: #FAF9F6; stroke: #E2DFD7; stroke-width: 1.5; }
+      .panel { fill: #FFFFFF; stroke: #E5E2DA; stroke-width: 1.2; }
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #151515; }
+      .subtitle { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; fill: #525252; }
+      .sec-title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.2px; font-weight: 800; fill: #262626; letter-spacing: 0.2px; }
+      .model { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #1A1A1A; }
+      .model-ours { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.9px; font-weight: 800; fill: #B71C1C; }
+      .meta { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; fill: #666666; }
+      .val { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #333333; }
+      .val-ours { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.5px; font-weight: 800; fill: #B71C1C; }
+      .val-indomain { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 12.1px; font-weight: 700; fill: #1E4E8C; }
+      .axis { font-family: 'Consolas', monospace; font-size: 10.5px; fill: #7A7A7A; }
+      .grid { stroke: #ECE9E2; stroke-width: 1; stroke-dasharray: 3,3; }
+      .bar-ours { fill: #D12229; }
+      .bar-indomain { fill: #2B6CB0; }
+      .bar-zs { fill: #94A3B8; }
+      .tag-text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.4px; font-weight: 600; fill: #444444; }
+      .footer { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 10.0px; fill: #5C5C5C; }
+
+    </style>
+  </defs>
+
+  <rect class="canvas" x="1" y="1" width="918" height="496" rx="10" />
+
+  <text class="title" x="28" y="37">German Fraktur (Line-Level Rec ONNX · Zero-Shot) — BnL Newspapers (3,507 Lines)</text>
+  <text class="subtitle" x="28" y="56">Character Error Rate (CER %, lower is better) · Same test split · Baselines: Agbeti-Messan et al., ICDAR 2026 (arXiv:2604.00725, Apr 2026, Table 5)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="70" width="12" height="12" rx="2" class="bar-ours" />
+  <text class="tag-text" x="46" y="80">ShelfPDF Fraktur ONNX (Zero-shot on BnL · 5.95 MB FP16 · CPU)</text>
+  <rect x="436" y="70" width="12" height="12" rx="2" class="bar-indomain" />
+  <text class="tag-text" x="454" y="80">Fine-tuned on BnL (GPU · ICDAR 2026)</text>
+  <rect x="698" y="70" width="12" height="12" rx="2" class="bar-zs" />
+  <text class="tag-text" x="716" y="80">Zero-shot External OCR</text>
+
+  <!-- Chart Panel -->
+  <rect class="panel" x="24" y="92" width="872" height="344" rx="6" />
+
+  <!-- X axis: x=300 (0%) to x=800 (40%) => 12.5px per 1% CER -->
+  <line class="grid" x1="300" y1="106" x2="300" y2="414" />
+  <line class="grid" x1="425" y1="106" x2="425" y2="414" />
+  <line class="grid" x1="550" y1="106" x2="550" y2="414" />
+  <line class="grid" x1="675" y1="106" x2="675" y2="414" />
+  <line class="grid" x1="800" y1="106" x2="800" y2="414" />
+  <text class="axis" x="296" y="429">0%</text>
+  <text class="axis" x="417" y="429">10%</text>
+  <text class="axis" x="542" y="429">20%</text>
+  <text class="axis" x="667" y="429">30%</text>
+  <text class="axis" x="792" y="429">40%</text>
+
+  <!-- Row 1: VAN 3.01% -> 37.6px -->
+  <text class="model" x="40" y="128">VAN</text>
+  <text class="meta" x="40" y="141">Fine-tuned on BnL · 1,473 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="117" width="37.6" height="20" rx="3" />
+  <text class="val-indomain" x="346" y="132">3.01%</text>
+
+  <!-- Row 2: DAN 3.03% -> 37.9px -->
+  <text class="model" x="40" y="165">DAN</text>
+  <text class="meta" x="40" y="178">Fine-tuned on BnL · 703 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="154" width="37.9" height="20" rx="3" />
+  <text class="val-indomain" x="346" y="169">3.03%</text>
+
+  <!-- Row 3: Mamba-AR 3.06% -> 38.25px -->
+  <text class="model" x="40" y="202">Mamba-AR</text>
+  <text class="meta" x="40" y="215">Fine-tuned on BnL · 2,915 MB VRAM · GPU</text>
+  <rect class="bar-indomain" x="300" y="191" width="38.3" height="20" rx="3" />
+  <text class="val-indomain" x="346" y="206">3.06%</text>
+
+  <!-- Row 4: ShelfPDF Fraktur ONNX (Ours) 3.87% -> 48.4px -->
+  <rect x="30" y="224" width="858" height="36" rx="4" fill="#FFF5F5" stroke="#F5C2C4" stroke-width="1" />
+  <text class="model-ours" x="40" y="240">ShelfPDF Fraktur ONNX (Ours)</text>
+  <text class="meta" x="40" y="253">Zero-shot on BnL · 5.95 MB FP16 · CPU</text>
+  <rect class="bar-ours" x="300" y="232" width="48.4" height="20" rx="3" />
+  <text class="val-ours" x="356" y="247">3.87%*</text>
+  <text class="meta" x="415" y="247">(raw diplomatic w/ ſ: 6.91%)</text>
+
+  <!-- Row 5: TrOCR fine-tuned 4.71% -> 58.9px -->
+  <text class="model" x="40" y="279">TrOCR (fine-tuned)</text>
+  <text class="meta" x="40" y="292">Fine-tuned on BnL · 334M params · 1,472 MB GPU</text>
+  <rect class="bar-indomain" x="300" y="268" width="58.9" height="20" rx="3" />
+  <text class="val-indomain" x="367" y="283">4.71%</text>
+
+  <!-- Row 6: PERO-OCR 15.73% -> 196.6px -->
+  <text class="model" x="40" y="316">PERO-OCR (eu_cz_2022)</text>
+  <text class="meta" x="40" y="329">Zero-shot · Pretrained EU newspaper model</text>
+  <rect class="bar-zs" x="300" y="305" width="196.6" height="20" rx="3" />
+  <text class="val" x="505" y="320">15.73%</text>
+
+  <!-- Row 7: Tesseract v5 21.42% -> 267.8px -->
+  <text class="model" x="40" y="353">Tesseract v5</text>
+  <text class="meta" x="40" y="366">Zero-shot · Open-source LSTM</text>
+  <rect class="bar-zs" x="300" y="342" width="267.8" height="20" rx="3" />
+  <text class="val" x="576" y="357">21.42%</text>
+
+  <!-- Row 8: TrOCR zero-shot 35.98% -> 449.8px -->
+  <text class="model" x="40" y="390">TrOCR (zero-shot)</text>
+  <text class="meta" x="40" y="403">Zero-shot · 334M params · Off-the-shelf</text>
+  <rect class="bar-zs" x="300" y="379" width="449.8" height="20" rx="3" />
+  <text class="val" x="758" y="394">35.98%</text>
+
+  <!-- Footnotes -->
+  <text class="footer" x="24" y="460">*ShelfPDF outputs diplomatic Fraktur glyphs (ſ, aͤ, ⸗); 3.87% aligns long-s, hyphens &amp; quotes to BnL's modern-s ground truth (raw un-normalized = 6.91%).</text>
+  <text class="footer" x="24" y="478">Granularity: Single-line recognition (Rec ONNX), matching ICDAR 2026 Table 5 protocol. Paper: Agbeti-Messan et al., ICDAR 2026 (arXiv:2604.00725, Apr 2026).</text>
+</svg>
