@@ -24,9 +24,9 @@
 
 <p align="center">
   <em>18 世纪德语哥特体扫描古籍纯 CPU 离线识别实景 —— 除 50+ 现代语言外，ShelfPDF 同时内置约 6 MB 的 <strong>德语哥特体（Fraktur）</strong>、<strong>古希腊语多调体</strong>、<strong>16–19 世纪旧罗马体（Antiqua）</strong> 与 <strong>希伯来语 + 元音点（Niqqud）</strong> 四大专属离线引擎。</em><br/>
-  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店安装 Windows 版（国内直连快）</strong></a> ·
-  <a href="https://cn.shelfpdf.com"><strong>网页版（中国大陆免代理直连 cn.shelfpdf.com）</strong></a> ·
-  <a href="https://shelfpdf.com"><strong>海外主站 shelfpdf.com</strong></a> ·
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店安装 Windows 版（国内高速直连）</strong></a> ·
+  <a href="https://cn.shelfpdf.com"><strong>网页版（中国大陆直连镜像）</strong></a> ·
+  <a href="https://shelfpdf.com"><strong>国际主站 shelfpdf.com</strong></a> ·
   <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows 便携版</strong></a>
 </p>
 
@@ -107,8 +107,8 @@
 - 在 OCR 工作台下拉菜单选择**德语哥特体 / 古希腊语 / 旧罗马体 / 希伯来语 / 韩语 / 俄语**，即可按需一键下载约 6–13 MB 离线模型包。
 
 ### 网页版（免费、免安装）
-- **中国大陆直连（推荐）**：**[cn.shelfpdf.com](https://cn.shelfpdf.com)** —— 因海外主站托管在 Cloudflare 免费节点，国内不挂代理访问 `shelfpdf.com` / `www.shelfpdf.com` 很可能超时或加载缓慢；国内用户请优先使用 **`cn.shelfpdf.com`**（直连独立服务器），或直接通过上方 **Microsoft Store** 安装全离线桌面版。
-- **海外主站**：**[shelfpdf.com](https://shelfpdf.com)** —— 全球边缘加速，覆盖全 8 款 OCR 引擎与 100% 浏览器本地 PDF 工具。
+- **中国大陆直连镜像（推荐）**：**[cn.shelfpdf.com](https://cn.shelfpdf.com)** —— 面向中国大陆网络环境提供的直连访问镜像；如需更稳定的大文件与离线体验，推荐通过上方 **Microsoft Store** 直接安装 Windows 桌面版。
+- **国际主站**：**[shelfpdf.com](https://shelfpdf.com)** —— 全球边缘加速，覆盖全 8 款 OCR 引擎与 100% 浏览器本地 PDF 工具。
 
 ---
 
