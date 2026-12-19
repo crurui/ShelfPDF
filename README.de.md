@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <em>Historischer Fraktur-Druck aus dem 18. Jahrhundert, 100 % offline auf der CPU erkannt — direkte Vorschau, 1-Klick-Schalter <code>ſ → s</code> &amp; <code>.txt</code>-Export.</em><br/>
+  <em>Historischer Fraktur-Druck aus dem 18. Jahrhundert, 100 % offline auf der CPU erkannt — neben 50+ modernen Sprachen bietet ShelfPDF vier spezialisierte ~6-MB-Engines für <strong>Deutsche Fraktur</strong>, <strong>Altgriechisch (Polytonisch)</strong>, <strong>Antiqua (16.–19. Jh.)</strong> und <strong>Hebräisch + Niqqud</strong>.</em><br/>
   <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Aus dem Microsoft Store laden</strong></a> ·
   <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable</strong></a> ·
   <a href="https://shelfpdf.com/de"><strong>Online unter shelfpdf.com testen</strong></a> ·
@@ -68,10 +68,17 @@
 
 ## Open-Weight-Modelle & offizielle Benchmarks (ONNX, Apache-2.0)
 
-Alle 4 historischen ~6-MB-Modelle (inkl. `fraktur_det_r2.onnx` und Wörterbüchern) stehen offen auf Hugging Face bereit:
+Alle 4 historischen ~6-MB-Modelle (inkl. des eigenen Fraktur-Zeilendetektors `fraktur_det_r2.onnx` und Wörterbüchern) stehen gebündelt in einem Hugging-Face-Repository bereit:
 
-- **Alle 4 Modelle gebündelt**: [`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
+- **Alle 4 Modelle in einem Repo**: [`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
 - **Fraktur-Einzelrepo & Browser-WASM-Demo**: [`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+
+| Spezial-Engine | Größe (FP16) | Besonderheit | Offizielles Benchmark-Ergebnis |
+|---|---:|---|---|
+| **[Deutsche Fraktur](https://shelfpdf.com/fraktur-ocr/)** | 5,95 MB (+2,35 MB Det) | Diplomgetreu (`ſ`, `aͤ/oͤ/uͤ`) + 1-Klick `ſ → s` | **3,87 %** norm. / **6,91 %** roh Zero-Shot auf BnL `lines_fraktur` (3.507 Zeilen, ICDAR 2026) |
+| **[Antiqua 16.–19. Jh.](https://shelfpdf.com/antiqua-ocr/)** | 5,96 MB | EN / FR / Frühneuzeit-Latein, `ſ → s` | **1,68 %** CER auf BnL `lines_antiqua` (4.821 Zeilen, #1 vs. ICDAR-2026-Baselines) |
+| **[Altgriechisch](https://shelfpdf.com/ancient-greek-ocr/)** | 5,99 MB | Volle polytonische Diakritika + Griechisch-Latein | **1,11 %** NFC-CER auf `seal04_test` (`0,67 %` `seal04_dev`, `1,20 %` Mischsatz) |
+| **[Hebräisch + Niqqud](https://shelfpdf.com/hebrew-ocr/)** | 5,95 MB | Niqqud + modernes RTL/BiDi + 1-Klick `אֶ → א` | **18,57 %** Vollseiten-CER (**#1 gesamt** vs. 10 Engines) auf 65 Seiten `HeOCR/p-mod-open-v0` |
 
 <p align="center">
   <img src="assets/bnl-fraktur-benchmark.svg" alt="BnL Fraktur OCR Benchmark (ICDAR 2026)" width="920" />

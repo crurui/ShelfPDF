@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <em>18th-century German Fraktur scan recognized 100% offline on CPU — side-by-side preview, 1-click <code>ſ → s</code> conversion, and clean <code>.txt</code> export.</em><br/>
+  <em>18th-century German Fraktur scan recognized 100% offline on CPU — ShelfPDF also ships dedicated ~6 MB offline engines for <strong>Ancient Greek (Polytonic)</strong>, <strong>16th–19th c. Antiqua (EN/FR/Latin)</strong>, and <strong>Hebrew + Niqqud</strong> alongside 50+ modern languages.</em><br/>
   <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>Install from Microsoft Store</strong></a> ·
   <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows x64 Portable Zip</strong></a> ·
   <a href="https://shelfpdf.com"><strong>Try Free Online at shelfpdf.com</strong></a> ·
@@ -68,10 +68,17 @@
 
 ## Open-Weight Historical OCR Models & Published Benchmarks
 
-All 4 specialized ~6 MB FP16 ONNX recognition models (plus `fraktur_det_r2.onnx` and dictionaries) are open-sourced under Apache-2.0 on Hugging Face:
+All 4 specialized ~6 MB FP16 ONNX recognition models (plus the dedicated `2.35 MB` `fraktur_det_r2.onnx` line detector and dictionaries) are open-sourced under **Apache-2.0** in a single Hugging Face repository:
 
-- **All 4 Historical Models (Unified Hub)**: [`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
-- **Standalone Fraktur Repo & Live Browser WASM Demo**: [`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+- **All 4 Historical Models (Unified Repo)**: [`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
+- **Standalone Fraktur Repo & Browser WASM Demo**: [`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+
+| Dedicated Engine | Size (FP16) | Key Capability | Published Benchmark Result |
+|---|---:|---|---|
+| **[German Fraktur](https://shelfpdf.com/fraktur-ocr/)** | 5.95 MB (+2.35 MB det) | Diplomatic `ſ`, `aͤ/oͤ/uͤ` + 1-click `ſ → s` | **3.87%** norm / **6.91%** raw CER zero-shot on BnL `lines_fraktur` (3,507 lines, ICDAR 2026) |
+| **[16–19c Antiqua](https://shelfpdf.com/antiqua-ocr/)** | 5.96 MB | EN / FR / Early Modern Latin, native `ſ → s` | **1.68%** raw CER on BnL `lines_antiqua` (4,821 lines, #1 vs ICDAR 2026 Table 4 baselines) |
+| **[Ancient Greek](https://shelfpdf.com/ancient-greek-ocr/)** | 5.99 MB | Full polytonic diacritics (`ἀ, ἁ, ᾄ`) + Greek–Latin CS | **1.11%** NFC CER on `seal04_test` polytonic (`0.67%` `seal04_dev`, `1.20%` Greek–Latin CS) |
+| **[Hebrew + Niqqud](https://shelfpdf.com/hebrew-ocr/)** | 5.95 MB | Vocalized Niqqud + modern RTL/BiDi + 1-click `אֶ → א` | **18.57%** full-page zero-shot CER (**#1 overall** vs 10 engines) on 65-page `HeOCR/p-mod-open-v0` |
 
 <p align="center">
   <img src="assets/bnl-fraktur-benchmark.svg" alt="BnL Historical Fraktur OCR Benchmark (ICDAR 2026)" width="920" />

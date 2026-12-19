@@ -9,7 +9,8 @@
 [![Engine](https://img.shields.io/badge/引擎-PaddleOCR%20%2B%20ONNX%20Runtime-181818?style=flat-square)](#为什么选择-shelfpdf)
 [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-4%20款开源古籍%20ONNX%20模型-F0B400?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
 [![Live Space](https://img.shields.io/badge/HF%20Space-哥特体浏览器在线试测-181818?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
-[![Website](https://img.shields.io/badge/官网-shelfpdf.com-D12229?style=flat-square)](https://shelfpdf.com)
+[![Website](https://img.shields.io/badge/海外主站-shelfpdf.com-D12229?style=flat-square)](https://shelfpdf.com)
+[![CN Mirror](https://img.shields.io/badge/中国大陆直连-cn.shelfpdf.com-16744C?style=flat-square)](https://cn.shelfpdf.com)
 
 [English](README.md) · **简体中文** · [Deutsch](README.de.md)
 
@@ -22,11 +23,11 @@
 </p>
 
 <p align="center">
-  <em>18 世纪德语哥特体扫描古籍 100% 纯 CPU 离线识别 —— 原页对照、一键 <code>ſ → s</code> 现代字形转换并导出 <code>.txt</code>。</em><br/>
-  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店安装 Windows 版</strong></a> ·
-  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>下载 Windows 便携版</strong></a> ·
-  <a href="https://shelfpdf.com"><strong>网页版免费试用 shelfpdf.com</strong></a> ·
-  <a href="https://media.shelfpdf.com/promo.mp4"><strong>观看 1 分钟演示 (MP4)</strong></a>
+  <em>18 世纪德语哥特体扫描古籍纯 CPU 离线识别实景 —— 除 50+ 现代语言外，ShelfPDF 同时内置约 6 MB 的 <strong>德语哥特体（Fraktur）</strong>、<strong>古希腊语多调体</strong>、<strong>16–19 世纪旧罗马体（Antiqua）</strong> 与 <strong>希伯来语 + 元音点（Niqqud）</strong> 四大专属离线引擎。</em><br/>
+  <a href="https://apps.microsoft.com/detail/9P26WT27V4T3"><strong>微软商店安装 Windows 版（国内直连快）</strong></a> ·
+  <a href="https://cn.shelfpdf.com"><strong>网页版（中国大陆免代理直连 cn.shelfpdf.com）</strong></a> ·
+  <a href="https://shelfpdf.com"><strong>海外主站 shelfpdf.com</strong></a> ·
+  <a href="https://github.com/crurui/ShelfPDF/releases/latest"><strong>Windows 便携版</strong></a>
 </p>
 
 ---
@@ -68,10 +69,17 @@
 
 ## 开源古籍 OCR 模型与公开基准评测
 
-全部 4 款约 6 MB FP16 轻量 ONNX 模型（含专属 `fraktur_det_r2.onnx` 与词表）已按 Apache-2.0 协议统一开源至 Hugging Face：
+全部 4 款约 6 MB FP16 轻量 ONNX 识别模型（含专属 `2.35 MB` 哥特体切行检测器 `fraktur_det_r2.onnx` 与词表）已按 **Apache-2.0** 协议统一开源在同一个 Hugging Face 仓库中：
 
 - **4 款古籍模型统一仓库**：[`cruziii/ppocr-historical-ocr-onnx`](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx)
 - **哥特体独立仓 & 浏览器 WASM 在线试测**：[`cruziii/ppocr-fraktur-onnx`](https://huggingface.co/cruziii/ppocr-fraktur-onnx) · [`cruziii/fraktur-ocr-demo`](https://huggingface.co/spaces/cruziii/fraktur-ocr-demo)
+
+| 专属引擎 | 体积 (FP16) | 核心特性 | 公开基准实测成绩 |
+|---|---:|---|---|
+| **[德语哥特体 Fraktur](https://shelfpdf.com/fraktur-ocr/)** | 5.95 MB (+2.35 MB 检测) | 保留外交体 `ſ`/`aͤ` + 一键 `ſ → s` | BnL `lines_fraktur`（3,507 行）零样本 **3.87%** 归一 / **6.91%** 原始 CER（ICDAR 2026） |
+| **[16–19 世纪 Antiqua](https://shelfpdf.com/antiqua-ocr/)** | 5.96 MB | 英/法/近代拉丁三语合一，原生 `ſ → s` | BnL `lines_antiqua`（4,821 行）**1.68%** 原始 CER（超 ICDAR 2026 Table 4 全部基线） |
+| **[古希腊语多调体](https://shelfpdf.com/ancient-greek-ocr/)** | 5.99 MB | 完整呼吸符/重音（`ἀ, ἁ, ᾄ`）+ 希拉混排 | `seal04_test` 多调体 **1.11%** CER（`seal04_dev` **0.67%**，希拉混排 **1.20%**） |
+| **[希伯来语 + 元音点](https://shelfpdf.com/hebrew-ocr/)** | 5.95 MB | 元音点 Niqqud + 现代 RTL/BiDi + 一键 `אֶ → א` | 零样本 65 页整页 `HeOCR/p-mod-open-v0` **18.57%** CER（**全场第 1**，超全部 10 款引擎） |
 
 <p align="center">
   <img src="assets/bnl-fraktur-benchmark.svg" alt="BnL 历史德语哥特体旧报评测对比（ICDAR 2026）" width="920" />
@@ -98,8 +106,9 @@
 - **绿色便携版**：前往 [GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest) 下载压缩包，解压即用，无需管理员权限或 Python 环境。
 - 在 OCR 工作台下拉菜单选择**德语哥特体 / 古希腊语 / 旧罗马体 / 希伯来语 / 韩语 / 俄语**，即可按需一键下载约 6–13 MB 离线模型包。
 
-### 网页版
-- **[shelfpdf.com](https://shelfpdf.com)** —— 全 8 款引擎在线 OCR，以及 100% 浏览器本地运行的 PDF 工具。
+### 网页版（免费、免安装）
+- **中国大陆直连（推荐）**：**[cn.shelfpdf.com](https://cn.shelfpdf.com)** —— 因海外主站托管在 Cloudflare 免费节点，国内不挂代理访问 `shelfpdf.com` / `www.shelfpdf.com` 很可能超时或加载缓慢；国内用户请优先使用 **`cn.shelfpdf.com`**（直连独立服务器），或直接通过上方 **Microsoft Store** 安装全离线桌面版。
+- **海外主站**：**[shelfpdf.com](https://shelfpdf.com)** —— 全球边缘加速，覆盖全 8 款 OCR 引擎与 100% 浏览器本地 PDF 工具。
 
 ---
 
