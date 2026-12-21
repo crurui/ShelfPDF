@@ -39,7 +39,8 @@
   - **[Altgriechisch (Polytonisch)](https://shelfpdf.com/ancient-greek-ocr/)**: `5,99 MB` FP16 mit Spiritus, Akzenten (`ἀ, ἁ, ᾄ`) und griechisch-lateinischem Mischsatz.
   - **[Antiqua 16.–19. Jh. (EN / FR / Latein)](https://shelfpdf.com/antiqua-ocr/)**: `5,96 MB` FP16 mit nativer Lang-s-Auflösung (`ſ → s`).
   - **[Hebräisch + Niqqud (RTL & BiDi)](https://shelfpdf.com/hebrew-ocr/)**: `5,95 MB` FP16 für vokalisierte und moderne Dokumente inkl. 1-Klick-Schalter `אֶ → א`.
-- **Gemacht für echte Bücher, Adressbücher & Genealogie-Scans**: Öffnen Sie 600-seitige historische PDFs flüssig ohne Seiten-Credits, wählen Sie beliebige Seitenbereiche und exportieren Sie sauberes `.txt`.
+- **Durchsuchbare PDFs & Korrektur direkt am Scan**: Exportieren Sie Scans als **durchsuchbare PDF** (Originaloptik bleibt erhalten — ideal für `Strg+F`, Kopieren und Zotero) oder als `.txt`. Ein Klick auf den Text springt direkt zur Stelle im Scan; Rahmen, Texteinblendung, Zeilenbearbeitung, Suchen & Ersetzen sowie Bereichsauswahl sind integriert.
+- **Gemacht für echte Bücher, Adressbücher & Genealogie-Scans**: Öffnen Sie 600-seitige historische PDFs flüssig ohne Seiten-Credits, wählen Sie beliebige Seitenbereiche und starten Sie einzelne Seiten bei Bedarf mit einer anderen Engine neu.
 - **Keine Anmeldung, keine Wasserzeichen, 100 % offline-fähig**: Kostenlos im Web ([shelfpdf.com](https://shelfpdf.com/de)) und offline unter Windows.
 
 ---
@@ -48,7 +49,7 @@
 
 | Workflow | Funktionen |
 |---|---|
-| **01 · OCR-Workbench** | Texterkennung aus gescannten PDFs & Bildern (50+ Sprachen + 4 historische Engines), Original-und-Text-Vorschau, Seitenbereich, `.txt`-Export. |
+| **01 · OCR-Workbench** | Texterkennung aus gescannten PDFs & Bildern (50+ Sprachen + 4 historische Engines), Korrektur am Original (Rahmen, Einblendung, Suchen & Ersetzen), Export als **durchsuchbare PDF** oder `.txt`. |
 | **02 · Seitenbearbeitung** | Miniaturansicht für große Bücher, Drehen, visuelles Zuschneiden von Scanrändern, Teilen und PDF-zu-Bilder-Export. |
 | **03 · Batch-PDF** | Mehrere PDFs lokal zusammenführen, komprimieren (Niedrig / Mittel / Hoch), verschlüsseln oder entschlüsseln. |
 | **04 · Bilder zu PDF** | JPG-, PNG- und BMP-Scans offline zu einem PDF zusammenstellen. |
@@ -102,7 +103,7 @@ Alle 4 historischen ~6-MB-Modelle (inkl. des eigenen Fraktur-Zeilendetektors `fr
 
 ### Windows 10 / 11 (x64)
 - **Microsoft Store (Empfohlen, signiert)**: [ShelfPDF im Microsoft Store installieren](https://apps.microsoft.com/detail/9P26WT27V4T3)
-- **Portable Zip**: Unter [GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest) herunterladen, entpacken und `ShelfPDF.exe` starten.
+- **Installer & Portable Zip**: `Setup-x64.exe` oder das portable Archiv unter [GitHub Releases](https://github.com/crurui/ShelfPDF/releases/latest) herunterladen (kein Python nötig).
 - Wählen Sie in der OCR-Workbench **Fraktur**, **Altgriechisch**, **Antiqua**, **Hebräisch**, **Koreanisch** oder **Russisch**, um das signierte Offline-Paket (~6–13 MB) per Klick zu laden.
 
 ### Web-App
