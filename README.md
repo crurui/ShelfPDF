@@ -39,7 +39,7 @@
   - **[Ancient Greek Polytonic](https://shelfpdf.com/ancient-greek-ocr/)**: `5.99 MB` FP16 with full breathing marks, accents (`ἀ, ἁ, ᾄ`), and Greek–Latin academic code-switching.
   - **[16th–19th c. Antiqua (EN / FR / Latin)](https://shelfpdf.com/antiqua-ocr/)**: `5.96 MB` FP16 resolving long `ſ → s` natively for Early Modern books and newspapers.
   - **[Hebrew + Niqqud (RTL & BiDi)](https://shelfpdf.com/hebrew-ocr/)**: `5.95 MB` FP16 handling both vocalized Niqqud scripture and modern unvocalized documents/digits, with 1-click `אֶ → א` strip-Niqqud switch.
-- **Searchable PDF export & side-by-side proofing**: Export scans as **dual-layer searchable PDFs** (original page look preserved, ready for `Ctrl+F`, copy/paste, and Zotero) or UTF-8 `.txt`. Click any line to jump to its source box on the scan, inspect with boxes or text overlay, edit inline, run Find & Replace, select a crop area, or re-run specific pages with another engine.
+- **Searchable PDF, reflowable Word (`.docx`) & side-by-side proofing**: Export scans as **dual-layer searchable PDFs** (original scan look preserved for `Ctrl+F`, copy/paste, and Zotero), **reflowable Word (`.docx`)** (clean reading-order paragraphs with automatic de-hyphenation, multi-column/vertical flow, headings, and RTL—built for comfortable editing rather than fixed-box layout facsimile), or UTF-8 `.txt`. Click any line to jump to its source box on the scan, inspect with boxes or text overlay, edit inline, run Find & Replace, select a crop area, or re-run specific pages with another engine.
 - **Built for real multi-hundred-page books**: Open 600+ page scanned PDFs smoothly, pick any page range, watch text stream in side-by-side, and cancel anytime.
 - **Zero signup, no watermarks, offline-ready**: Free forever on [shelfpdf.com](https://shelfpdf.com) and offline-capable on Windows (Microsoft Store & Portable Zip).
 
@@ -49,7 +49,7 @@
 
 | Workflow | What You Can Do |
 |---|---|
-| **01 · Multilingual & Historical OCR** | Extract text from scanned PDFs and images (50+ modern languages + Fraktur, Ancient Greek, Antiqua, Hebrew + Niqqud), side-by-side proofing (boxes, overlay, inline edit, find & replace), and export **searchable PDF** or `.txt`. |
+| **01 · Multilingual & Historical OCR** | Extract text from scanned PDFs and images (50+ modern languages + Fraktur, Ancient Greek, Antiqua, Hebrew + Niqqud), side-by-side proofing (boxes, overlay, inline edit, find & replace), and export **searchable PDF**, **reflowable Word (`.docx`)**, or `.txt`. |
 | **02 · Page Processing** | Visually inspect thumbnails, rotate left/right, crop scan margins across pages, split page ranges, and export PDF pages to images. |
 | **03 · Batch PDF** | Drag-and-drop multiple PDFs to merge, compress (Low / Medium / High), encrypt, or decrypt locally in one pass. |
 | **04 · Images to PDF** | Combine JPG, PNG, and BMP scans into a clean PDF document locally. |
